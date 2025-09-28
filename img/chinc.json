@@ -1,0 +1,11 @@
+{
+    "name": "CHINC",
+    "description": "A wild chinc just appeared!!",
+    "image": "https://ipfs.io/ipfs/bafybeihmbaw2bnqxlzkqasjuojnx7sbys5dsbdqjii4c3dt5k7ox3ru4rq",
+    "attributes": [
+        {
+            "trait_type": "chilling",
+            "value": 100
+        }
+    ]
+}
