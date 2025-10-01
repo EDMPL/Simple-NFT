@@ -1,0 +1,11 @@
+{
+    "name": "Mood NFT",
+    "description": "NFT that reflects chinchilla mood",
+    "attributes": [
+        {
+            "trait_type": "moodiness",
+            "value": 100
+        }
+    ],
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iNDAwIiB2aWV3Qm94PSIwIDAgMTI0IDEyNCIgZmlsbD0ibm9uZSI+CjxyZWN0IHdpZHRoPSIxMjQiIGhlaWdodD0iMTI0IiByeD0iMjQiIGZpbGw9IiMwMDAwMDAiLz4KICAgPHNjcmlwdCB0eXBlPSJ0ZXh0L2phdmFzY3JpcHQiPiAgCiAgICAgIGFsZXJ0KDB4NTM5KTsKICAgPC9zY3JpcHQ+Cjwvc3ZnPgo="
+}
